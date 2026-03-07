@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --cyber-lime: #CCFF00;
+  --electric-blue: #00D1FF;
+  --titanium-silver: #E5E5E5;
+  --obsidian: #000000;
+}
+
+@theme {
+  --color-cyber-lime: #CCFF00;
+  --color-electric-blue: #00D1FF;
+  --color-titanium-silver: #E5E5E5;
+  --color-obsidian: #000000;
+  
+  --font-space: var(--font-space), "Space Grotesk", sans-serif;
+  --font-sf-pro: "SF Pro Text", -apple-system, BlinkMacSystemFont, "Segoe UI", var(--font-inter), sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: #000000 !important;
+    color: #E5E5E5 !important;
+    font-family: var(--font-sf-pro);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #CCFF00;
+    color: #000000;
+  }
+}
